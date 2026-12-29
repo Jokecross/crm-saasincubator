@@ -967,7 +967,7 @@ main:has(#viewDash:not([hidden])) > .page-head{display:none}
   font-size:10.5px;font-weight:800;vertical-align:middle;white-space:nowrap;
 }
 .tag-page.jvj{background:#E3B64F;color:#0B0B0C}
-/* Skool : un rouge plus vif que la pastille « Page Sirius », pour ne pas les confondre. */
+/* Skool : un rouge plus vif que la pastille de la page, pour ne pas les confondre. */
 .tag-page.skool{background:#E5172B;color:#fff;text-transform:uppercase;letter-spacing:.06em}
 .panel-head .tag-page{margin-left:0}
 .lien-espace{text-decoration:none}
@@ -2028,7 +2028,7 @@ main:has(#viewDash:not([hidden])) > .page-head{display:none}
    Clé publique (anon) : elle ne donne accès à rien sans compte,
    les règles RLS exigent d'être membre de la table `staff`.
    ============================================================ */
-/* [À FOURNIR : projet Supabase de Thomas] l'URL du projet et sa clé anon.
+/* L'URL du projet et sa clé anon.
    Tant qu'elles sont vides, la connexion affiche « Configuration Supabase
    manquante ». Jamais la clé service_role ici. */
 const SUPABASE_URL = 'https://nwpsbtcrspexpxvavjdu.supabase.co';
@@ -4865,7 +4865,7 @@ async function chargerSources(){
    ============================================================ */
 let topPlage = 'mois', topMinuteur = null;
 /* Les récompenses du mois, en plus des commissions : [médaille, rang, montant en $].
-   [À FOURNIR : les récompenses de Thomas, s'il y en a]. Vide, le bloc ne
+   Les récompenses, s'il y en a. Vide, le bloc ne
    s'affiche pas. Exemple : [['🥇', '1er', 100], ['🥈', '2e', 50]] */
 const RECOMPENSES = [];
 

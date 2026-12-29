@@ -15,3 +15,8 @@ scripts/installation-complete.sql
 scripts/equipe.json
 scripts/installation-*.sql
 captures/
+A-COMPLETER.md
+README.md
+docs
+scripts
+supabase
